@@ -2,14 +2,14 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./execution-signal-github.png">
     <source media="(prefers-color-scheme: light)" srcset="./execution-signal-github-light.png">
-    <img src="./execution-signal-github-light.png" width="100%" alt="Covenant State — a disturbance settling into a governed state">
+    <img src="./execution-signal-github-light.png" width="100%" alt="Covenant State: a line that swings up and down, then settles and runs steady in green">
   </picture>
 </a>
 
 # Covenant State
 
-**Execution State as Code.**
+**Build an agentic company.**
 
-Enterprise AI needs execution governance. We build execution controls that keep declared intent and execution state aligned.
+One founder. AI teams do the work. You make the decisions.
 
 [Website](https://covenantstate.com) · [Contact](mailto:hello@covenantstate.com)
