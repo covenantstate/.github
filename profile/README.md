@@ -10,6 +10,6 @@
 
 **Build an agentic company.**
 
-One founder. AI teams do the work. You make the decisions.
+A company of one. AI teams execute. You decide.
 
 [Website](https://covenantstate.com) · [Contact](mailto:hello@covenantstate.com)
